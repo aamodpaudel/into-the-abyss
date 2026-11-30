@@ -1,6 +1,6 @@
 # Into the Abyss
 ### the nihilist who never left the temple
-
+https://aamodpaudel.github.io/into-the-abyss/
 An autoethnographic web game by **Aamod Paudel**, based on my portfolio *The Nihilist Who Never Left the Temple: Four Philosophies, One Starting Point*.
 
 You start in Belbas, Nepal, carrying a cycle across the icy Rohini river. Then you dive into the questions that never left me: *Why do we exist? Who am I? Why do we suffer? Why is there something rather than nothing?* You fall through one world after another. Every world asks the same questions, and every world gives a different answer.
